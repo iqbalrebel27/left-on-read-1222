@@ -2,17 +2,21 @@
 """Left on Read, One Sentence: Your Funniest Excuse.
 
 Writes exactly one sentence to entry.txt (four fallback paths) and
-prints it: an excuse for leaving someone on read. The phone is busy
-being dad's engine flashlight and the narrator is frozen on his
-orders, so replying has to wait. Standard library only.
+prints it: an excuse for leaving someone on read. Both of the
+narrator's hands are on the rope holding Uncle Ray's boat at the dock
+while Ray is still at the snack bar, so replying has to wait.
+Standard library only.
 """
 
 import os
 
+# Round-2 rewrite (rank 439/4,448): both hands explicitly tied to the
+# rope, a named third party (Uncle Ray), the consequence still running
+# ("he's still at the snack bar"), and the betrayal twist last.
 SENTENCE = (
-    "sorry, i read it while holding my phone as the flashlight inside "
-    "my dad's engine, and he kept saying 'right there, don't move' "
-    "like i was part of the toolbox."
+    "sorry, i read it with both hands on the rope keeping uncle ray's "
+    "boat at the dock, and he's still at the snack bar yelling "
+    "'don't let go, you're doing great'."
 )
 
 
